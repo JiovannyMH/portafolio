@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 760" role="img" aria-labelledby="t1">
+  <title id="t1">Proyecto Ecommerce</title>
+  <rect width="1200" height="760" fill="#0b0709"/>
+  <rect x="40" y="40" width="1120" height="680" rx="30" fill="#1f1018" stroke="#7b1f35" stroke-width="4"/>
+  <rect x="110" y="120" width="640" height="90" rx="14" fill="#521323"/>
+  <rect x="110" y="250" width="330" height="180" rx="16" fill="#ffffff"/>
+  <rect x="470" y="250" width="280" height="180" rx="16" fill="#cda9b2"/>
+  <rect x="110" y="470" width="640" height="100" rx="16" fill="#ffffff"/>
+  <rect x="800" y="120" width="290" height="450" rx="16" fill="#7b1f35"/>
+  <text x="110" y="100" fill="#f3e8eb" font-size="44" font-family="Arial">Ecommerce Vino</text>
+</svg>

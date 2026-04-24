@@ -1,0 +1,55 @@
+@import url('https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Work+Sans:wght@400;500;600;700&display=swap');
+
+:root {
+  --bg-main: #080607;
+  --bg-panel: #140b10;
+  --bg-card: #1f1018;
+  --bordo: #521323;
+  --vino: #7b1f35;
+  --text-main: #f5f1f2;
+  --text-soft: #d3c7ca;
+  --line: #31101d;
+  --white: #ffffff;
+  --shadow: 0 16px 45px rgba(0, 0, 0, 0.35);
+  --radius-lg: 22px;
+  --radius-md: 14px;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  min-height: 100%;
+}
+
+body {
+  font-family: 'Work Sans', sans-serif;
+  color: var(--text-main);
+  background:
+    radial-gradient(circle at 20% 15%, rgba(123, 31, 53, 0.45), transparent 35%),
+    radial-gradient(circle at 85% 70%, rgba(82, 19, 35, 0.42), transparent 40%),
+    linear-gradient(155deg, #050304 0%, #14090f 50%, #090507 100%);
+}
+
+#root {
+  min-height: 100svh;
+}
+
+h1,
+h2,
+h3 {
+  margin: 0;
+  font-family: 'Bebas Neue', sans-serif;
+  letter-spacing: 0.04em;
+}
+
+p {
+  margin: 0;
+}
+
+a {
+  color: inherit;
+}

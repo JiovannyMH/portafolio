@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 760" role="img" aria-labelledby="t3">
+  <title id="t3">Proyecto App de Turnos</title>
+  <rect width="1200" height="760" fill="#080607"/>
+  <rect x="40" y="40" width="1120" height="680" rx="30" fill="#1c0f17" stroke="#7b1f35" stroke-width="4"/>
+  <rect x="100" y="100" width="1000" height="90" rx="14" fill="#521323"/>
+  <rect x="100" y="230" width="460" height="430" rx="18" fill="#f8f2f4"/>
+  <rect x="600" y="230" width="500" height="130" rx="18" fill="#ffffff"/>
+  <rect x="600" y="380" width="500" height="130" rx="18" fill="#ffffff"/>
+  <rect x="600" y="530" width="500" height="130" rx="18" fill="#d9bec5"/>
+  <text x="100" y="88" fill="#f3e8eb" font-size="44" font-family="Arial">App de Turnos</text>
+</svg>
